@@ -5,7 +5,7 @@ weight: 1
 description: "Home page."
 ---
 
-<h2 class="text-l font-bold py-4 not-prose"> 
+<h2 class="mt-4 text-l font-bold py-4 not-prose"> 
     // TODO, visit
     <a href="/random/"> something else </a>
     in the meanwhile.

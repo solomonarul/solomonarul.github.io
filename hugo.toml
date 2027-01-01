@@ -1,5 +1,5 @@
 baseURL = 'https://solomonarul.github.io/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = "solomonarul.github.io"
 theme = 'hugo-bearcub'
 
@@ -28,3 +28,6 @@ theme = 'hugo-bearcub'
     disableWatch = true
     source = 'hugo_stats.json'
     target = 'assets/notwatching/hugo_stats.json'
+
+[security.exec]
+  allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
