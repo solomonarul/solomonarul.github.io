@@ -5,7 +5,7 @@ weight: 4
 description: "About me."
 ---
 
-<h2 class="mt-12 text-l font-bold py-4 not-prose"> 
+<h2 class="mt-4 text-l font-bold py-4 not-prose"> 
     // TODO, visit
     <a href="/random/"> something else </a>
     in the meanwhile.
